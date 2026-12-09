@@ -1,9 +1,43 @@
-from turtle import*
-forward(200)
-back(200)
-right(90)
-forward(200)
-left(90)
-forward(200)
 
-exitonclick
+
+  
+
+
+
+#  macivari=(x=6):
+#     for i in range(x)
+#         print(i+1,55)
+
+
+
+
+# def forward():
+#     print("⏩⏩⏩")
+
+# def back():
+#     print("🔙🔙🔙")
+          
+# def top():
+#     print("↗️↗️↗️")
+
+# def bottom():
+#     print("↙️↙️↙️")
+
+# def main():
+#         forward()
+#         forward()
+#         back()
+#         back()
+
+# main()
+
+
+def macivari (X=10):
+    
+    for i in range (X):
+        print(55)
+
+macivari()
+
+
+
