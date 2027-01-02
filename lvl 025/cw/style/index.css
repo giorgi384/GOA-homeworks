@@ -1,0 +1,16 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face{
+    font-family:"duck";
+    src:url(../font/Roboto_Condensed/RobotoCondensed-Italic-VariableFont_wght.ttf)
+}
+
+.roboto-condensed-sans {
+  font-family:"duck";
+  font-optical-sizing: auto;
+  font-weight:500;
+  font-style: normal;
+}
